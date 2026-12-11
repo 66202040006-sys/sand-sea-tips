@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAND & SEA TRIPS | แพ็กเกจเที่ยวทะเลแบบไปเช้าเย็นกลับ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo-link">
+                <img src="images/logo.png" alt="SAND & SEA TRIPS Logo" class="logo-img">
+                <span class="brand-name">SAND & SEA TRIPS</span>
+            </a>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="เปิดเมนูนำทาง">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li>
+                        <a href="#home" class="nav-link active">
+                            <img src="images/icon-home.png" alt="" class="nav-icon">
+                            <span>หน้าแรก</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#features" class="nav-link">
+                            <img src="images/icon-features.png" alt="" class="nav-icon">
+                            <span>จุดเด่นทริป</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#products" class="nav-link">
+                            <img src="images/icon-products.png" alt="" class="nav-icon">
+                            <span>แพ็กเกจทัวร์</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#promotion" class="nav-link">
+                            <img src="images/icon-promotion.png" alt="" class="nav-icon">
+                            <span>โปรโมชั่น</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="nav-link">
+                            <img src="images/icon-contact.png" alt="" class="nav-icon">
+                            <span>ติดต่อเรา</span>
+                        </a>
+                    </li>
+                </ul>
+                <a href="#bookingModal" class="btn btn-primary nav-cta open-booking" data-package="เลือกแพ็กเกจในขั้นตอนถัดไป">จองทริปเลย</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="images/banner.jpg" alt="บรรยากาศทะเล SAND & SEA TRIPS" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <span class="hero-badge">ออกไปพบความสุขริมทะเล</span>
+            <h1 class="hero-title">SAND & SEA TRIPS</h1>
+            <p class="hero-subtitle">แพ็กเกจเที่ยวทะเลแบบไปเช้าเย็นกลับ พร้อมกิจกรรมชมวิวและพักผ่อน ออกแบบมาเพื่อแก๊งเพื่อน คู่รัก และครอบครัว</p>
+            <div class="hero-actions">
+                <a href="#products" class="btn btn-sand btn-lg">ดูแพ็กเกจแนะนำ</a>
+                <button type="button" class="btn btn-primary btn-lg open-booking" data-package="One Day Island Trip (899 บาท/คน)">จองทริปเลย</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features section-padding" id="features">
+        <div class="container">
+            <div class="section-header">
+                <img src="images/icon-features.png" alt="จุดเด่นบริการ" class="section-icon">
+                <h2 class="section-title">ทำไมต้องเลือก SAND & SEA TRIPS</h2>
+                <p class="section-desc">เติมเต็มวันหยุดสั้นๆ ของคุณให้พิเศษกว่าเดิม ด้วยบริการที่ใส่ใจทุกรายละเอียด</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">
+                        <img src="images/icon-home.png" alt="เดินทางสะดวก" class="feature-icon">
+                    </div>
+                    <h3>เที่ยวครบจบใน 1 วัน</h3>
+                    <p>โปรแกรมไปเช้าเย็นกลับ จัดสรรเวลาลงตัว ไม่ต้องลางานหลายวันก็สัมผัสทะเลสวยน้ำใสได้เต็มอิ่ม</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">
+                        <img src="images/icon-products.png" alt="กิจกรรมหลากหลาย" class="feature-icon">
+                    </div>
+                    <h3>กิจกรรมชมวิวและพักผ่อน</h3>
+                    <p>ทั้งดำน้ำตื้นชมปะการัง ล่องเรือชมพระอาทิตย์ตก และมุมถ่ายรูปสุดชิคริมชายหาดส่วนตัว</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">
+                        <img src="images/icon-promotion.png" alt="เหมาะกับทุกกลุ่ม" class="feature-icon">
+                    </div>
+                    <h3>ตอบโจทย์ทุกไลฟ์สไตล์</h3>
+                    <p>ดูแลอย่างเป็นกันเอง เหมาะทั้งกลุ่มเพื่อนสายลุย คู่รักสายชิล และครอบครัวที่ต้องการความสะดวกสบาย</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products section-padding" id="products">
+        <div class="container">
+            <div class="section-header">
+                <img src="images/icon-products.png" alt="แพ็กเกจทัวร์" class="section-icon">
+                <h2 class="section-title">แพ็กเกจเที่ยวทะเลแนะนำ</h2>
+                <p class="section-desc">เลือกทริปที่ใช่สำหรับวันพักผ่อนของคุณ พร้อมอุปกรณ์และทีมงานดูแลตลอดเส้นทาง</p>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 01 -->
+                <article class="product-card">
+                    <div class="product-img-box">
+                        <img src="images/product-01.jpg" alt="One Day Island Trip" class="product-img">
+                        <span class="product-tag">ยอดนิยม</span>
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-title">ONE DAY ISLAND TRIP</h3>
+                        <p class="product-desc">ทริปดำน้ำชมเกาะแบบไปเช้าเย็นกลับ สนุกกับโลกใต้ทะเลน้ำใส หาดทรายขาว พร้อมบริการอาหารกลางวันและอุปกรณ์ดำน้ำครบชุด</p>
+                        <ul class="product-highlights">
+                            <li>เรือรับ-ส่งเกาะ พร้อมเสื้อชูชีพและหน้ากากดำน้ำ</li>
+                            <li>จุดแวะถ่ายรูปและพักผ่อนริมชายหาด</li>
+                            <li>ไกด์ท้องถิ่นดูแลตลอดการเดินทาง</li>
+                        </ul>
+                        <div class="product-footer">
+                            <div class="price-box">
+                                <span class="price-label">ราคาเริ่มต้น</span>
+                                <span class="price-value">899 <small>บาท/คน</small></span>
+                            </div>
+                            <button type="button" class="btn btn-primary open-booking" data-package="One Day Island Trip (899 บาท/คน)" data-price="899">จองแพ็กเกจนี้</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 02 -->
+                <article class="product-card">
+                    <div class="product-img-box">
+                        <img src="images/product-02.jpg" alt="Sunset Boat Experience" class="product-img">
+                        <span class="product-tag tag-sunset">บรรยากาศสุดโรแมนติก</span>
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-title">SUNSET BOAT EXPERIENCE</h3>
+                        <p class="product-desc">ล่องเรือชมวิวทะเลช่วงบ่ายถึงเย็น ดื่มด่ำแสงพระอาทิตย์ตกกลางทะเล บรรยากาศสุดประทับใจสำหรับคู่รัก กลุ่มเพื่อน และครอบครัว</p>
+                        <ul class="product-highlights">
+                            <li>ล่องเรือชมวิวเกาะและจุดชมพระอาทิตย์ตก</li>
+                            <li>เครื่องดื่มต้อนรับและเซ็ตของว่างบนเรือ</li>
+                            <li>แวะจุดถ่ายรูปสะพานไม้และชายหาดเงียบสงบ</li>
+                        </ul>
+                        <div class="product-footer">
+                            <div class="price-box">
+                                <span class="price-label">ราคาเริ่มต้น</span>
+                                <span class="price-value">1,290 <small>บาท/คน</small></span>
+                            </div>
+                            <button type="button" class="btn btn-primary open-booking" data-package="Sunset Boat Experience (1,290 บาท/คน)" data-price="1290">จองแพ็กเกจนี้</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotion Section -->
+    <section class="promotion section-padding" id="promotion">
+        <div class="container">
+            <div class="promo-wrapper">
+                <div class="promo-image-col">
+                    <img src="images/promotion.png" alt="โปรโมชั่นส่วนลด 10%" class="promo-img">
+                </div>
+                <div class="promo-content-col">
+                    <div class="promo-badge">
+                        <img src="images/icon-promotion.png" alt="" class="promo-badge-icon">
+                        <span>โปรโมชั่นพิเศษ</span>
+                    </div>
+                    <h2 class="promo-title">จองแพ็กเกจเดียวกัน 2 คน<br><span>ลด 10% จากยอดรวมคุ้ม!</span></h2>
+                    <p class="promo-desc">ชวนคนรู้ใจ เพื่อนสนิท หรือคนในครอบครัวออกเดินทางไปด้วยกัน รับส่วนลดสูงสุด 10% ทันทีเมื่อจองแพ็กเกจเดียวกันตั้งแต่ 2 ท่านขึ้นไป</p>
+                    
+                    <div class="promo-calc-box">
+                        <div class="calc-item">
+                            <span>One Day Island Trip (2 ท่าน)</span>
+                            <strong>เหลือเพียง 1,618 บาท <small>(ปกติ 1,798 บาท)</small></strong>
+                        </div>
+                        <div class="calc-item">
+                            <span>Sunset Boat Experience (2 ท่าน)</span>
+                            <strong>เหลือเพียง 2,322 บาท <small>(ปกติ 2,580 บาท)</small></strong>
+                        </div>
+                    </div>
+
+                    <button type="button" class="btn btn-sand btn-lg open-booking" data-package="โปรโมชั่นคู่ 2 คน ลด 10%" data-promo="true">รับสิทธิ์โปรโมชั่นเลย</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo-wrap">
+                    <img src="images/logo.png" alt="SAND & SEA TRIPS Logo" class="footer-logo">
+                    <h3>SAND & SEA TRIPS</h3>
+                </div>
+                <p>ผู้เชี่ยวชาญด้านแพ็กเกจเที่ยวทะเลแบบไปเช้าเย็นกลับ มอบประสบการณ์ชมวิวและพักผ่อนที่น่าจดจำสำหรับทุกคน</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>เมนูนำทาง</h4>
+                <ul>
+                    <li><a href="#home">หน้าแรก</a></li>
+                    <li><a href="#features">จุดเด่นบริการ</a></li>
+                    <li><a href="#products">แพ็กเกจทัวร์</a></li>
+                    <li><a href="#promotion">โปรโมชั่นพิเศษ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>
+                    <img src="images/icon-contact.png" alt="" class="footer-icon">
+                    ติดต่อสอบถามข้อมูล
+                </h4>
+                <p><strong>โทรศัพท์:</strong> <a href="tel:+1234567890">+123-456-7890</a></p>
+                <p><strong>เว็บไซต์:</strong> <a href="#home">www.reallygreatsite.com</a></p>
+                <p><strong>เวลาทำการ:</strong> ทุกวัน 08:00 – 20:00 น.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 SAND & SEA TRIPS. สงวนลิขสิทธิ์.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal-backdrop" id="bookingModal" aria-hidden="true">
+        <div class="modal-dialog" role="dialog" aria-labelledby="modalTitle">
+            <button type="button" class="modal-close" id="closeModalBtn" aria-label="ปิดหน้าต่าง">&times;</button>
+            <div class="modal-header">
+                <img src="images/logo.png" alt="SAND & SEA TRIPS" class="modal-logo">
+                <h3 id="modalTitle">จองแพ็กเกจเที่ยวทะเล</h3>
+                <p>กรอกข้อมูลเพื่อรับการติดต่อกลับและยืนยันสิทธิ์โปรโมชั่น</p>
+            </div>
+            <form id="bookingForm" class="booking-form">
+                <div class="form-group">
+                    <label for="packageSelect">เลือกแพ็กเกจ</label>
+                    <select id="packageSelect" name="package" required>
+                        <option value="One Day Island Trip (899 บาท/คน)" data-price="899">One Day Island Trip — 899 บาท/คน</option>
+                        <option value="Sunset Boat Experience (1,290 บาท/คน)" data-price="1290">Sunset Boat Experience — 1,290 บาท/คน</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="travelDate">วันที่ต้องการเดินทาง</label>
+                        <input type="date" id="travelDate" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guestCount">จำนวนผู้เดินทาง (คน)</label>
+                        <input type="number" id="guestCount" name="guests" min="1" max="30" value="2" required>
+                    </div>
+                </div>
+
+                <div class="price-summary" id="priceSummary">
+                    <!-- อัปเดตอัตโนมัติผ่าน script.js -->
+                </div>
+
+                <div class="form-group">
+                    <label for="customerName">ชื่อ-นามสกุล ผู้ติดต่อ</label>
+                    <input type="text" id="customerName" name="name" placeholder="ระบุชื่อของคุณ" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerPhone">เบอร์โทรศัพท์ติดต่อ</label>
+                    <input type="tel" id="customerPhone" name="phone" placeholder="เช่น 08X-XXX-XXXX" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">ยืนยันการจองทริป</button>
+            </form>
+            <div class="booking-success" id="bookingSuccess" hidden>
+                <h4>ส่งข้อมูลการจองเรียบร้อยแล้ว!</h4>
+                <p id="successDetail"></p>
+                <button type="button" class="btn btn-sand" id="resetBookingBtn">ปิดหน้าต่าง</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
